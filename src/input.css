@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn {
+        @apply inline-block px-8 py-3 rounded font-medium text-sm transition-all duration-300 uppercase tracking-wide cursor-pointer border-2 border-transparent;
+    }
+
+    .btn-gold {
+        @apply bg-gold text-white border-gold hover:bg-gold-dark hover:border-gold-dark;
+    }
+
+    .btn-outline {
+        @apply bg-transparent text-white border-white hover:bg-white hover:text-dark-brown;
+    }
+
+    .container-custom {
+        @apply max-w-7xl mx-auto px-5;
+    }
+
+    .section-title {
+        @apply font-serif text-4xl font-bold text-dark-brown mb-4;
+    }
+}

@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Design & Home Renovation Services</title>
+    <meta name="description"
+        content="Premium interior design and home renovation services. Specialists in modern, neat, and high-quality residential interiors. Completed 200+ projects.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#D4AF37',
+                        'gold-dark': '#B59020',
+                        'brown': '#5D4037',
+                        'dark-brown': '#3E2723',
+                        'light-bg': '#F9F7F2',
+                    },
+                    fontFamily: {
+                        'sans': ['Outfit', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-left.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-scale {
+            opacity: 0;
+            transform: scale(0.9);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-scale.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(100px);
+            transition: all 0.8s ease-out;
+        }
+
+        .slide-in-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="#home" class="font-serif text-3xl font-bold">
+                <span class="text-gold">Luxe</span><span class="text-dark-brown">Interiors</span>
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex gap-8">
+                    <li><a href="#home"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Home</a>
+                    </li>
+                    <li><a href="#about"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">About</a>
+                    </li>
+                    <li><a href="#services"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Services</a>
+                    </li>
+                    <li><a href="#contact"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-5">
+                <div class="hidden md:flex gap-4 text-brown text-xl">
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-youtube"></i></a>
+                </div>
+                <button id="mobile-toggle" class="md:hidden text-2xl text-dark-brown">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <ul class="flex flex-col p-5 gap-3">
+                <li><a href="#home"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Home</a>
+                </li>
+                <li><a href="#about"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">About</a>
+                </li>
+                <li><a href="#services"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Services</a>
+                </li>
+                <li><a href="#contact"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors smooth-scroll">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="relative h-screen flex items-center justify-center text-center text-white bg-cover bg-center"
+        style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/hero-bg.png');">
+        <div class="max-w-4xl mx-auto px-5 z-10">
+            <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6 reveal">
+                Elevate Your Living Space with <span class="text-gold">Timeless Elegance</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90 reveal">
+                Expert interior design and home renovation services tailored to your lifestyle. Completed 200+
+                residential projects with precision and care.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center reveal">
+                <a href="#contact"
+                    class="inline-block px-8 py-3 bg-gold text-white font-medium uppercase rounded hover:bg-gold-dark transition-all transform hover:scale-105 smooth-scroll">Get
+                    a Free Quote</a>
+                <a href="#services"
+                    class="inline-block px-8 py-3 bg-transparent text-white font-medium uppercase rounded border-2 border-white hover:bg-white hover:text-dark-brown transition-all smooth-scroll">Explore
+                    Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-gold text-white py-16">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="slide-in-right">
+                    <h2 class="text-5xl font-bold mb-2 stat-number" data-target="200" data-suffix="+">1+</h2>
+                    <p class="uppercase tracking-wide">Projects Completed</p>
+                </div>
+                <div class="slide-in-right" style="transition-delay: 0.3s;">
+                    <h2 class="text-5xl font-bold mb-2 stat-number" data-target="10" data-suffix="+">1+</h2>
+                    <p class="uppercase tracking-wide">Years Experience</p>
+                </div>
+                <div class="slide-in-right" style="transition-delay: 0.6s;">
+                    <h2 class="text-5xl font-bold mb-2 stat-number" data-target="100" data-suffix="%">1%</h2>
+                    <p class="uppercase tracking-wide">Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-dark-brown mb-4">About Us</h2>
+                <div class="w-16 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div class="reveal-left">
+                    <div class="h-96 rounded-lg overflow-hidden shadow-xl">
+                        <img src="images/team-about.jpg" alt="Our Team at Work" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="space-y-6 reveal-right">
+                    <h3 class="font-serif text-3xl text-brown">Who We Are</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Luxe Interiors is a premier home renovation and interior design company dedicated to
+                        transforming residential spaces. With over <strong>200+ completed projects</strong>, we have
+                        built a reputation for excellence, creativity, and reliability.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We don't just design; we collaborate. Our strong network of skilled craftsmen, vendors, and
+                        designers ensures that every project is executed with precision and neat finishing.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium">Complete Home Renovation</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium">Custom Wardrobe & Kitchens</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium">Modern & Functional Designs</span>
+                        </li>
+                    </ul>
+                    <a href="about.html"
+                        class="inline-flex items-center gap-2 text-brown font-semibold hover:text-gold transition-colors text-lg">
+                        View More About Us <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mission & Values -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div
+                    class="bg-light-bg p-8 border-l-4 border-gold rounded-lg hover:shadow-lg transition-shadow reveal-left">
+                    <h3 class="font-serif text-2xl font-bold text-dark-brown mb-4">Our Mission</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        To provide modern, functional, and high-quality interior solutions that reflect the unique
+                        personality of each homeowner.
+                    </p>
+                </div>
+                <div
+                    class="bg-light-bg p-8 border-l-4 border-gold rounded-lg hover:shadow-lg transition-shadow reveal-right">
+                    <h3 class="font-serif text-2xl font-bold text-dark-brown mb-4">Our Core Values</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-gold"></i> Neat & Clean
+                            Finishing</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-gold"></i> Transparency &
+                            Integrity</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-gold"></i> Premium
+                            Quality</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-light-bg">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-dark-brown mb-4">Our Services</h2>
+                <p class="text-gray-600 text-lg mb-4">Comprehensive interior solutions for every corner of your home.
+                </p>
+                <div class="w-16 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Kitchen -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-kitchen.png" alt="Kitchen Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Kitchen Interiors</h3>
+                        <p class="text-gray-600 mb-4">Modern, modular, and functional kitchen designs that inspire
+                            culinary creativity.</p>
+                    </div>
+                </div>
+
+                <!-- Living Room -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-living.jpg" alt="Living Room Interior"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Living Room Design</h3>
+                        <p class="text-gray-600 mb-4">Elegant and comfortable hall designs perfect for relaxation and
+                            hosting guests.</p>
+                    </div>
+                </div>
+
+                <!-- Bedroom -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-bedroom.jpg" alt="Bedroom Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Bedroom Interiors</h3>
+                        <p class="text-gray-600 mb-4">Serene and stylish bedroom makeovers for your ultimate personal
+                            retreat.</p>
+                    </div>
+                </div>
+
+                <!-- Wardrobe -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-wardrobe.jpg" alt="Wardrobe Design" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Wardrobe Design</h3>
+                        <p class="text-gray-600 mb-4">Custom wardrobe solutions that maximize space with elegant
+                            designs.</p>
+                    </div>
+                </div>
+
+                <!-- Dining -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-dining.jpg" alt="Dining Room Interior"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Dining Room</h3>
+                        <p class="text-gray-600 mb-4">Create memorable dining experiences with elegant furniture and
+                            lighting.</p>
+                    </div>
+                </div>
+
+                <!-- Balcony -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-balcony.jpg" alt="Balcony Design" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Balcony Design</h3>
+                        <p class="text-gray-600 mb-4">Transform your balcony into a green oasis or cozy coffee spot.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="text-center reveal">
+                <a href="services.html"
+                    class="inline-flex items-center gap-2 px-8 py-3 bg-gold text-white font-medium uppercase rounded hover:bg-gold-dark transition-all transform hover:scale-105 text-lg">
+                    View All Services <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-dark-brown mb-4">Get In Touch</h2>
+                <p class="text-gray-600 text-lg mb-4">We'd love to hear about your dream home project.</p>
+                <div class="w-16 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8 reveal-left">
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 bg-gold rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-phone-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-dark-brown text-lg mb-1">Phone</h4>
+                            <p class="text-gray-600">+91 98765 43210</p>
+                            <p class="text-gray-600">+91 91234 56789</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 bg-gold rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-dark-brown text-lg mb-1">Email</h4>
+                            <p class="text-gray-600">contact@luxeinteriors.com</p>
+                            <p class="text-gray-600">support@luxeinteriors.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 bg-gold rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-dark-brown text-lg mb-1">Address</h4>
+                            <p class="text-gray-600">123 Design Street, Creative City,<br>State, Country - 500001</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-4">Follow Us</h3>
+                        <div class="flex gap-4 text-3xl">
+                            <a href="#" class="text-brown hover:text-gold transition-colors"><i
+                                    class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="text-brown hover:text-gold transition-colors"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-brown hover:text-gold transition-colors"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="#" class="text-brown hover:text-gold transition-colors"><i
+                                    class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+
+                    <a href="contact.html"
+                        class="inline-flex items-center gap-2 text-brown font-semibold hover:text-gold transition-colors text-lg">
+                        View Full Contact Page <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Quick Contact Form -->
+                <div class="bg-light-bg p-8 rounded-lg shadow-lg reveal-right">
+                    <h3 class="font-serif text-2xl text-dark-brown mb-6">Quick Contact</h3>
+                    <form class="space-y-5" id="contact-form">
+                        <div>
+                            <input type="text" placeholder="Your Name" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-gold transition-all">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Email Address" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-gold transition-all">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="Phone Number" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-gold transition-all">
+                        </div>
+                        <div>
+                            <textarea rows="4" placeholder="Your Message" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-gold transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full px-8 py-3 bg-gold text-white font-medium uppercase rounded hover:bg-gold-dark transition-all transform hover:scale-105">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-serif text-xl mb-4">Luxe Interiors</h3>
+                    <p class="text-sm">Creating beautiful, functional living spaces with precision and passion.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-gold transition-colors smooth-scroll">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors smooth-scroll">About</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors smooth-scroll">Services</a>
+                        </li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors smooth-scroll">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i class="fas fa-phone-alt text-gold"></i> +91 98765 43210
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope text-gold"></i>
+                            contact@luxeinteriors.com</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-map-marker-alt text-gold"></i> 123 Design
+                            Street</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Follow Us</h3>
+                    <div class="flex gap-4 text-2xl">
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 text-center text-sm">
+                <p>&copy; 2026 Luxe Interiors. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/1234567890" target="_blank"
+        class="fixed bottom-8 right-8 w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Scroll Reveal Animation
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .slide-in-right');
+
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal(); // Initial check
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('.smooth-scroll').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Counter Animation
+        const stats = document.querySelectorAll('.stat-number');
+        const duration = 2000; // Total duration 2 seconds
+
+        const animateCounters = () => {
+            const startTime = performance.now();
+
+            const updateCount = (currentTime) => {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+
+                stats.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const suffix = counter.getAttribute('data-suffix') || '';
+                    const currentCount = Math.floor(progress * (target - 1) + 1);
+                    counter.innerText = currentCount + suffix;
+                });
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCount);
+                }
+            };
+
+            requestAnimationFrame(updateCount);
+        };
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                animateCounters();
+                statsObserver.unobserve(entries[0].target);
+            }
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.bg-gold');
+        if (statsSection) statsObserver.observe(statsSection);
+    </script>
+</body>
+
+</html>

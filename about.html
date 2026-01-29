@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Luxe Interiors</title>
+    <meta name="description"
+        content="Learn about Luxe Interiors, our mission, and our experience in residential interior design and home renovation.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#D4AF37',
+                        'gold-dark': '#B59020',
+                        'brown': '#5D4037',
+                        'dark-brown': '#3E2723',
+                        'light-bg': '#F9F7F2',
+                    },
+                    fontFamily: {
+                        'sans': ['Outfit', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-out forwards',
+                        'slide-up': 'slideUp 0.7s ease-out forwards',
+                        'scale-in': 'scaleIn 0.5s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50 animate-fade-in">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="font-serif text-3xl font-bold">
+                <span class="text-gold">Luxe</span><span class="text-dark-brown">Interiors</span>
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex gap-8">
+                    <li><a href="index.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors">Home</a></li>
+                    <li><a href="about.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors border-b-2 border-gold">About
+                            Us</a></li>
+                    <li><a href="services.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors">Services</a></li>
+                    <li><a href="contact.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-5">
+                <div class="hidden md:flex gap-4 text-brown text-xl">
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-youtube"></i></a>
+                </div>
+                <button id="mobile-toggle" class="md:hidden text-2xl text-dark-brown">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <ul class="flex flex-col p-5 gap-3">
+                <li><a href="index.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Home</a></li>
+                <li><a href="about.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">About Us</a></li>
+                <li><a href="services.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Services</a></li>
+                <li><a href="contact.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-light-bg py-20 text-center animate-fade-in">
+        <div class="max-w-7xl mx-auto px-5">
+            <h1 class="font-serif text-5xl font-bold text-dark-brown mb-4">About Us</h1>
+            <p class="text-gray-600 text-lg">Our journey in crafting beautiful homes</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div class="animate-scale-in">
+                    <div class="h-96 rounded-lg overflow-hidden shadow-xl">
+                        <img src="images/team-about.jpg" alt="Our Team at Work" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="space-y-6 animate-slide-up">
+                    <h2 class="font-serif text-4xl font-bold text-dark-brown">Who We Are</h2>
+                    <div class="w-16 h-1 bg-gold"></div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Luxe Interiors is a premier home renovation and interior design company dedicated to
+                        transforming residential spaces. With over <strong>200+ completed projects</strong>, we have
+                        built a reputation for excellence, creativity, and reliability.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We don't just design; we collaborate. Our strong network of skilled craftsmen, vendors, and
+                        designers ensures that every project—from a simple room refresh to a full home renovation—is
+                        executed with precision and neat finishing.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="text-center p-4 bg-light-bg rounded-lg">
+                            <h3 class="text-4xl font-bold text-gold mb-2">200+</h3>
+                            <p class="text-gray-700 uppercase text-sm tracking-wide">Projects</p>
+                        </div>
+                        <div class="text-center p-4 bg-light-bg rounded-lg">
+                            <h3 class="text-4xl font-bold text-gold mb-2">100%</h3>
+                            <p class="text-gray-700 uppercase text-sm tracking-wide">Quality</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mission & Values -->
+            <div class="grid md:grid-cols-2 gap-8 animate-slide-up">
+                <div class="bg-light-bg p-8 border-l-4 border-gold rounded-lg hover:shadow-lg transition-shadow">
+                    <h3 class="font-serif text-2xl font-bold text-dark-brown mb-4">Our Mission</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        To provide modern, functional, and high-quality interior solutions that reflect the unique
+                        personality of each homeowner, ensuring a stress-free renovation experience.
+                    </p>
+                </div>
+                <div class="bg-light-bg p-8 border-l-4 border-gold rounded-lg hover:shadow-lg transition-shadow">
+                    <h3 class="font-serif text-2xl font-bold text-dark-brown mb-4">Our Core Values</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium text-gray-700">Neat & Clean Finishing</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium text-gray-700">Transparency & Integrity</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium text-gray-700">Customer-Centric Design</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold text-xl"></i>
+                            <span class="font-medium text-gray-700">Premium Material Quality</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-serif text-xl mb-4">Luxe Interiors</h3>
+                    <p class="text-sm">Creating beautiful, functional living spaces with precision and passion.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i class="fas fa-phone-alt text-gold"></i> +91 98765 43210
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope text-gold"></i>
+                            contact@luxeinteriors.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Follow Us</h3>
+                    <div class="flex gap-4 text-2xl">
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 text-center text-sm">
+                <p>&copy; 2026 Luxe Interiors. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

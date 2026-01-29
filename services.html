@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Luxe Interiors</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#D4AF37',
+                        'gold-dark': '#B59020',
+                        'brown': '#5D4037',
+                        'dark-brown': '#3E2723',
+                        'light-bg': '#F9F7F2',
+                    },
+                    fontFamily: {
+                        'sans': ['Outfit', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-out forwards',
+                        'slide-up': 'slideUp 0.7s ease-out forwards',
+                        'scale-in': 'scaleIn 0.5s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50 animate-fade-in">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="font-serif text-3xl font-bold">
+                <span class="text-gold">Luxe</span><span class="text-dark-brown">Interiors</span>
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex gap-8">
+                    <li><a href="index.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors">Home</a></li>
+                    <li><a href="about.html" class="text-dark-brown font-medium hover:text-gold transition-colors">About
+                            Us</a></li>
+                    <li><a href="services.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors border-b-2 border-gold">Services</a>
+                    </li>
+                    <li><a href="contact.html"
+                            class="text-dark-brown font-medium hover:text-gold transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-5">
+                <button id="mobile-toggle" class="md:hidden text-2xl text-dark-brown">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <ul class="flex flex-col p-5 gap-3">
+                <li><a href="index.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Home</a></li>
+                <li><a href="about.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">About Us</a></li>
+                <li><a href="services.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Services</a></li>
+                <li><a href="contact.html"
+                        class="block text-dark-brown font-medium hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-light-bg py-20 text-center animate-fade-in">
+        <div class="max-w-7xl mx-auto px-5">
+            <h1 class="font-serif text-5xl font-bold text-dark-brown mb-4">Our Services</h1>
+            <p class="text-gray-600 text-lg">Comprehensive design and renovation solutions for every corner of your
+                home.</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Kitchen -->
+                <div
+                    class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-kitchen.png" alt="Kitchen Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Kitchen Interior Design</h3>
+                        <p class="text-gray-600 mb-4">We create modular kitchens that are both stylish and highly
+                            practical. From maximize storage to ergonomic layouts, we ensure your kitchen is the heart
+                            of your home.</p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-gold"></i> Modular Units
+                            </li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-gold"></i> High-quality
+                                Hardware</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Living Room -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up"
+                    style="animation-delay: 0.1s;">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-living.jpg" alt="Living Room Interior"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Living Room Interiors</h3>
+                        <p class="text-gray-600">Designing welcoming living spaces that reflect your personality. We
+                            focus on lighting, furniture arrangement, and decor to create a perfect gathering spot.</p>
+                    </div>
+                </div>
+
+                <!-- Bedroom -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up"
+                    style="animation-delay: 0.2s;">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-bedroom.jpg" alt="Bedroom Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Bedroom Interior Design</h3>
+                        <p class="text-gray-600">Turn your bedroom into a peaceful sanctuary. Our designs prioritize
+                            comfort and aesthetics, utilizing soothing colors and smart space management.</p>
+                    </div>
+                </div>
+
+                <!-- Wardrobe -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up"
+                    style="animation-delay: 0.3s;">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-wardrobe.jpg" alt="Wardrobe Design" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Wardrobe Design</h3>
+                        <p class="text-gray-600">Custom wardrobe solutions that maximize space. Walk-in closets, sliding
+                            doors, and internal organizers tailored to your specific storage needs.</p>
+                    </div>
+                </div>
+
+                <!-- Dining Room -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up"
+                    style="animation-delay: 0.4s;">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-dining.jpg" alt="Dining Room Interior"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Dining Room Interiors</h3>
+                        <p class="text-gray-600">Create memorable dining experiences. We design dining areas that
+                            facilitate conversation, with elegant furniture and ambient lighting.</p>
+                    </div>
+                </div>
+
+                <!-- Balcony -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 animate-slide-up"
+                    style="animation-delay: 0.5s;">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/service-balcony.jpg" alt="Balcony Design" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl text-dark-brown mb-3">Balcony Interior Design</h3>
+                        <p class="text-gray-600">Transform your balcony into a green oasis or a cozy coffee spot. We use
+                            weather-resistant materials and creative positioning for plants and seating.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Old Home Renovation - Full Width -->
+            <div
+                class="mt-8 bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 animate-slide-up">
+                <div class="grid md:grid-cols-2">
+                    <div class="h-64 md:h-auto overflow-hidden">
+                        <img src="images/service-renovation.jpg" alt="Home Renovation"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 flex flex-col justify-center">
+                        <h3 class="font-serif text-3xl text-dark-brown mb-4">Old Home Renovation</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Breathe new life into your old home. We specialize in complete structural and aesthetic
+                            makeovers, modernizing your space while preserving its charm. Our renovation services cover
+                            flooring, painting, civil changes, and electrical upgrades.
+                        </p>
+                        <a href="contact.html"
+                            class="inline-block px-8 py-3 bg-gold text-white font-medium uppercase rounded hover:bg-gold-dark transition-all transform hover:scale-105 w-fit">
+                            Get a Renovation Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-serif text-xl mb-4">Luxe Interiors</h3>
+                    <p class="text-sm">Creating beautiful, functional living spaces.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i class="fas fa-phone-alt text-gold"></i> +91 98765 43210
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope text-gold"></i>
+                            contact@luxeinteriors.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Follow Us</h3>
+                    <div class="flex gap-4 text-2xl">
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 text-center text-sm">
+                <p>&copy; 2026 Luxe Interiors. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
